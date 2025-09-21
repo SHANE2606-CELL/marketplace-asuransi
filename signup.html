@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand"><a href="index.html">Insure<span class="dot">.</span></a></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="login.html">Login</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Daftar</h2>
+      <form id="signupForm">
+        <input type="text" id="signupName" placeholder="Nama Lengkap" required>
+        <input type="email" id="signupEmail" placeholder="Email" required>
+        <input type="password" id="signupPassword" placeholder="Password (min 8)" required>
+        <input type="password" id="signupConfirm" placeholder="Konfirmasi Password" required>
+        <input type="text" id="signupPhone" placeholder="Nomor HP (08xxx)" required>
+        <div class="actions">
+          <button type="submit" class="btn primary">Daftar</button>
+          <a href="login.html" class="btn outline">Login</a>
+        </div>
+      </form>
+      <p id="signupMsg" class="muted"></p>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>© 2025 Marketplace Asuransi</p></div></footer>
+</body>
+</html>
+

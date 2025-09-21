@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beli Asuransi Mobil</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand"><a href="index.html">Insure<span class="dot">.</span></a></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="history.html">Histori</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Form Pembelian — Asuransi Mobil</h2>
+      <p class="muted">Semua field harus diisi. Foto: upload 6 foto (depan, belakang, kiri, kanan, dashboard, mesin).</p>
+
+      <form id="mobilForm" enctype="multipart/form-data">
+        <div class="grid-2">
+          <input type="text" id="merk" placeholder="Merk Mobil" required>
+          <input type="text" id="jenis" placeholder="Jenis Mobil" required>
+        </div>
+
+        <div class="grid-3">
+          <input type="number" id="tahun" placeholder="Tahun Pembuatan (YYYY)" min="1900" max="2025" required>
+          <input type="number" id="harga" placeholder="Harga Mobil (Rp, tanpa titik)" min="0" required>
+          <input type="text" id="pemilik" placeholder="Nama Pemilik" required>
+        </div>
+
+        <div class="grid-3">
+          <input type="text" id="plat" placeholder="Nomor Plat Mobil" required>
+          <input type="text" id="mesin" placeholder="Nomor Mesin" required>
+          <input type="text" id="rangka" placeholder="Nomor Rangka" required>
+        </div>
+
+        <label>Upload Foto (depan, belakang, kiri, kanan, dashboard, mesin) — maksimal 6 file</label>
+        <input type="file" id="fotoFiles" accept="image/*" multiple required>
+        <div id="preview" class="preview-grid"></div>
+
+        <div class="actions">
+          <button type="button" id="hitungBtn" class="btn">Hitung Premi</button>
+          <button type="submit" class="btn primary">Checkout</button>
+        </div>
+
+        <p id="premiHasil" class="result"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>© 2025 Marketplace Asuransi</p></div></footer>
+</body>
+</html>

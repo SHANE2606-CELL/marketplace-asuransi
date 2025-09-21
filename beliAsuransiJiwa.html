@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beli Asuransi Jiwa</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand"><a href="index.html">Insure<span class="dot">.</span></a></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="history.html">Histori</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Form Pembelian — Asuransi Jiwa</h2>
+      <form id="jiwaForm">
+        <div class="grid-2">
+          <input type="text" id="jiwaNama" placeholder="Nama Lengkap" required>
+          <input type="number" id="jiwaUmur" placeholder="Umur" min="0" required>
+        </div>
+        <div class="grid-2">
+          <input type="text" id="jiwaPekerjaan" placeholder="Pekerjaan" required>
+          <input type="number" id="jiwaGaji" placeholder="Gaji Per Bulan (Rp)" required>
+        </div>
+        <div class="grid-2">
+          <input type="text" id="jiwaHP" placeholder="Nomor HP" required>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="hitungJiwaBtn" class="btn">Hitung Premi</button>
+          <button type="submit" class="btn primary">Checkout</button>
+        </div>
+        <p id="premiJiwaHasil" class="result"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>© 2025 Marketplace Asuransi</p></div></footer>
+</body>
+</html>

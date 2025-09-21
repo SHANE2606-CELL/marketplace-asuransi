@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand"><a href="index.html">Insure<span class="dot">.</span></a></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="signup.html">Sign Up</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <div class="actions">
+          <button type="submit" class="btn primary">Login</button>
+          <a href="signup.html" class="btn outline">Daftar</a>
+        </div>
+      </form>
+      <p id="loginMsg" class="muted"></p>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>© 2025 Marketplace Asuransi</p></div></footer>
+</body>
+</html>
